@@ -1,4 +1,0 @@
-This project performs as a pigeon-deterring system, with the Jetson Nano in the middle.
-It uses the webcam's feed as an input, on which the jetson nano performs image
-detection. Then, the jetson controls two servo motors in order to follow the bird and
-turns on a laser pointer when its center is in the middle of the frame.
